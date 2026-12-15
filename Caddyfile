@@ -1,0 +1,7 @@
+:8080 {
+	@apex host joshuacarrasco.com jecs.me
+	redir @apex https://www.{host}{uri} 308
+
+	root * /srv
+	file_server
+}

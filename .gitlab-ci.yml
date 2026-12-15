@@ -1,0 +1,11 @@
+include:
+  - component: $CI_SERVER_FQDN/csnet/ci/deploy@main
+    inputs:
+      ingress: edge
+      domains:
+        - www.joshuacarrasco.com
+        - joshuacarrasco.com
+        - jecs.me
+        - www.jecs.me
+      public:
+        - "443:8080/https"
